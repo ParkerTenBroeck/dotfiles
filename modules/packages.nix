@@ -5,12 +5,11 @@
   home-manager.users.may = { pkgs, ... }: {
     home.packages = with pkgs; [
       openjdk21
-      vlc
       spotify
-      jetbrains.idea
+      # jetbrains.idea
       obs-studio
       discord
-      jetbrains.rust-rover
+      # jetbrains.rust-rover
       halloy
       dino
     ];

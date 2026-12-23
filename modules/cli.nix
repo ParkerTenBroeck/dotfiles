@@ -6,14 +6,25 @@
   
   home-manager.users.may.home.packages = with pkgs; [ 
     fastfetch
+    
     wget
+    
     tmux
-    file
-    btop
     screen
-    ranger # file manager
+    
     ripgrep
+    bat
+    file
+    fd # find alternative
     cloc
-    gdu
+
+    btop
+    gdu # disk usage command
+    dust # tree dir view (+ size)
+    duf # better df
+    
+    ranger # file manager
+
+    tldr # concise man
   ];
 }
