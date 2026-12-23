@@ -13,7 +13,11 @@ in
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
     ../modules/fonts.nix
-    ../modules/programs/packages.nix
+    ../modules/programs/openjdk21.nix
+    ../modules/programs/spotify.nix
+    ../modules/programs/discord.nix
+    ../modules/programs/halloy.nix
+    ../modules/programs/dino.nix
     ../modules/networking/wireguard-server.nix
     ../modules/desktop/kde
     ../modules/programs/tex.nix

@@ -6,7 +6,10 @@
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
     ../modules/fonts.nix
-    ../modules/programs/packages.nix
+    ../modules/programs/openjdk21.nix
+    ../modules/programs/spotify.nix
+    ../modules/programs/halloy.nix
+    ../modules/programs/dino.nix
     ../modules/desktop/hyprland
     ../modules/programs/tex.nix
     ../modules/services/virt.nix

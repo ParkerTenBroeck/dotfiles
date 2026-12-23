@@ -1,3 +1,4 @@
+# default cli programs
 { pkgs, ...}: {
   imports = [
     ./chawan.nix
