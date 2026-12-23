@@ -12,7 +12,7 @@ in
     ../modules/hardware/amd.nix
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
-    ../modules/fonts.nix
+    ../modules/system/fonts.nix
     ../modules/programs/openjdk21.nix
     ../modules/programs/spotify.nix
     ../modules/programs/discord.nix

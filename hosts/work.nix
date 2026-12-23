@@ -3,7 +3,7 @@
     ./common.nix
     ../modules/networking/networking.nix
     ../modules/bluetooth.nix
-    ../modules/fonts.nix
+    ../modules/system/fonts.nix
     ../modules/programs/spotify.nix
     ../modules/services/docker.nix
     ../modules/desktop/kde

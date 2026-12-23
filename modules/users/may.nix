@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{ pkgs, ... }: {
   users.users.may = {
     isNormalUser = true;
     description = "may";

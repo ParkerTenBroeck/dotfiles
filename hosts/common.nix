@@ -1,8 +1,8 @@
 {
   imports = [
-    ../modules/agenix.nix
-    ../modules/home-manager.nix
-    ../modules/locale.nix
+    ../modules/system/agenix.nix
+    ../modules/system/home-manager.nix
+    ../modules/system/locale.nix
     ../modules/shell
     ../modules/users/may.nix
     ../modules/services/sshd.nix
