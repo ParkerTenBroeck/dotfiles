@@ -9,7 +9,7 @@ in
     ./common.nix
     ../modules/networking.nix
     ../modules/bluetooth.nix
-    ../modules/amd.nix
+    ../modules/hardware/amd.nix
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
     ../modules/fonts.nix
