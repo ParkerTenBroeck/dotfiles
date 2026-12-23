@@ -18,9 +18,6 @@
 
   nixpkgs.config.allowUnfree = true;
 
-  virtualisation.docker.enable = true;
-  users.users.may.extraGroups = [ "docker" ];
-
   networking.hostName = "work";
   networking.firewall.allowedTCPPorts = [ 5900 8026 25565 42069 8000 8080 9003 ];
 
