@@ -2,7 +2,7 @@
   imports = [
     # assume any desktop env will have audio
     ../audio.nix
-    ../gui.nix
+    ../programs/gui.nix
   ];
 
 

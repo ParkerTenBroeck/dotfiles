@@ -2,10 +2,8 @@
   
   imports = [
     ./kitty.nix
-    ./udisks2.nix
+    ../udisks2.nix
   ];
-
-
 
   home-manager.users.may = { config, lib, pkgs, ... }: {
     

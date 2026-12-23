@@ -4,8 +4,8 @@
     ../modules/networking.nix
     ../modules/bluetooth.nix
     ../modules/fonts.nix
-    ../modules/packages.nix
-    # ../modules/tex.nix
+    ../modules/programs/packages.nix
+    # ../modules/programs/tex.nix
     ../modules/docker.nix
     ../modules/desktop/kde
     ../modules/hardware/thinkpad_tp15_g_3_nvidia.nix

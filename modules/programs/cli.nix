@@ -1,7 +1,7 @@
 { pkgs, ...}: {
   imports = [
     ./chawan.nix
-    ./editors
+    ../editors
   ];
   
   home-manager.users.may.home.packages = with pkgs; [ 

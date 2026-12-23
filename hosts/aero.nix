@@ -5,7 +5,7 @@
     ../modules/networking.nix
     ../modules/bluetooth.nix
     ../modules/games/minecraft.nix
-    ../modules/gui.nix
+    ../modules/programs/gui.nix
     ../modules/audio.nix
   ];
 

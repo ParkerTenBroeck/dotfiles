@@ -6,11 +6,11 @@
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
     ../modules/fonts.nix
-    ../modules/packages.nix
+    ../modules/programs/packages.nix
     ../modules/desktop/hyprland
-    ../modules/tex.nix
+    ../modules/programs/tex.nix
     ../modules/virt.nix
-    ../modules/arduino.nix
+    ../modules/programs/arduino.nix
     ../../perf_mode/perf_mode.nix
   ];
 

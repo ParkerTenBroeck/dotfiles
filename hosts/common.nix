@@ -6,8 +6,8 @@
     ../modules/shell
     ../modules/users/may.nix
     ../modules/ssh.nix
-    ../modules/git.nix
-    ../modules/cli.nix
+    ../modules/programs/git.nix
+    ../modules/programs/cli.nix
     ../modules/networking.nix
   ];
 }

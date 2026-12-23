@@ -13,10 +13,10 @@ in
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
     ../modules/fonts.nix
-    ../modules/packages.nix
+    ../modules/programs/packages.nix
     ../modules/wireguard-server.nix
     ../modules/desktop/kde
-    ../modules/tex.nix
+    ../modules/programs/tex.nix
     ../modules/forgejo.nix
     ../modules/revprox.nix
   ];
