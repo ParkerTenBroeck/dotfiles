@@ -9,8 +9,8 @@ in {
     ./hypr-conf.nix
     ./nwg-panel-conf.nix
     # assume any desktop env will have audio
-    ../audio.nix
-    ../gui.nix
+    ../../audio.nix
+    ../../gui.nix
   ];
 
   

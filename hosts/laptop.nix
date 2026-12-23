@@ -7,7 +7,7 @@
     ../modules/games/minecraft.nix
     ../modules/fonts.nix
     ../modules/packages.nix
-    ../modules/hyprland
+    ../modules/desktop/hyprland
     ../modules/tex.nix
     ../modules/virt.nix
     ../modules/arduino.nix

@@ -5,7 +5,7 @@
     ../modules/bluetooth.nix
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
-    ../modules/kde
+    ../modules/desktop/kde
     ../modules/hardware/thinkpad_tp15_g_3_nvidia.nix
   ];
 

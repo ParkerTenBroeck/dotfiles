@@ -1,7 +1,7 @@
 { pkgs, ...}: {
   imports = [
     ./common.nix
-    ../modules/aeroshell.nix
+    ../modules/desktop/aeroshell.nix
     ../modules/networking.nix
     ../modules/bluetooth.nix
     ../modules/games/minecraft.nix

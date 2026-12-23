@@ -15,7 +15,7 @@ in
     ../modules/fonts.nix
     ../modules/packages.nix
     ../modules/wireguard-server.nix
-    ../modules/kde
+    ../modules/desktop/kde
     ../modules/tex.nix
     ../modules/forgejo.nix
     ../modules/revprox.nix

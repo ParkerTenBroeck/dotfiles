@@ -2,8 +2,8 @@
 
   imports = [
     # assume any desktop env will have audio
-    ../audio.nix
-    ../gui.nix
+    ../../audio.nix
+    ../../gui.nix
   ];
 
   home-manager.sharedModules = [
