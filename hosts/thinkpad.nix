@@ -1,7 +1,7 @@
 { pkgs, ...}: {
   imports = [
     ./common.nix
-    ../modules/networking.nix
+    ../modules/networking/networking.nix
     ../modules/bluetooth.nix
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix

@@ -7,18 +7,18 @@ in
 {
   imports = [
     ./common.nix
-    ../modules/networking.nix
+    ../modules/networking/networking.nix
     ../modules/bluetooth.nix
     ../modules/hardware/amd.nix
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
     ../modules/fonts.nix
     ../modules/programs/packages.nix
-    ../modules/wireguard-server.nix
+    ../modules/networking/wireguard-server.nix
     ../modules/desktop/kde
     ../modules/programs/tex.nix
-    ../modules/forgejo.nix
-    ../modules/revprox.nix
+    ../modules/services/forgejo.nix
+    ../modules/services/revprox.nix
   ];
 
   nixpkgs.config.allowUnfree = true;

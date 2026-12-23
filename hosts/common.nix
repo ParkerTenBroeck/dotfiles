@@ -5,9 +5,9 @@
     ../modules/locale.nix
     ../modules/shell
     ../modules/users/may.nix
-    ../modules/ssh.nix
+    ../modules/services/sshd.nix
     ../modules/programs/git.nix
     ../modules/programs/cli.nix
-    ../modules/networking.nix
+    ../modules/networking/networking.nix
   ];
 }

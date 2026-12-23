@@ -1,10 +1,10 @@
 { config, pkgs, ... }:
 let
-  wg-key-pub-home = builtins.readFile ../secrets/wireguard/home_pub;
+  wg-key-pub-home = builtins.readFile ../../secrets/wireguard/home_pub;
 in
 {
-  age.secrets.wg-server-priv.file = ../secrets/wireguard/server_priv.age;
-  age.secrets.wg-home-psk.file = ../secrets/wireguard/home_psk.age;
+  age.secrets.wg-server-priv.file = ../../secrets/wireguard/server_priv.age;
+  age.secrets.wg-home-psk.file = ../../secrets/wireguard/home_psk.age;
 
   networking.wireguard.enable = true;
 

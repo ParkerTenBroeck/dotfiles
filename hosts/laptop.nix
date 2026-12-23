@@ -1,7 +1,7 @@
 { pkgs, ...}: {
   imports = [
     ./common.nix
-    ../modules/networking.nix
+    ../modules/networking/networking.nix
     ../modules/bluetooth.nix
     ../modules/games/steam.nix
     ../modules/games/minecraft.nix
@@ -9,7 +9,7 @@
     ../modules/programs/packages.nix
     ../modules/desktop/hyprland
     ../modules/programs/tex.nix
-    ../modules/virt.nix
+    ../modules/services/virt.nix
     ../modules/programs/arduino.nix
     ../../perf_mode/perf_mode.nix
   ];

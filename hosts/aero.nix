@@ -2,7 +2,7 @@
   imports = [
     ./common.nix
     ../modules/desktop/aeroshell.nix
-    ../modules/networking.nix
+    ../modules/networking/networking.nix
     ../modules/bluetooth.nix
     ../modules/games/minecraft.nix
     ../modules/programs/gui.nix
