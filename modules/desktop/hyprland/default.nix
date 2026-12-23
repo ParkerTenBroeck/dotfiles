@@ -11,6 +11,7 @@ in {
     # assume any desktop env will have audio
     ../../audio.nix
     ../../programs/gui.nix
+    ../../services/udisks2.nix
   ];
 
   
