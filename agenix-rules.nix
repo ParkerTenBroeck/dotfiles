@@ -9,10 +9,14 @@ let
   
   laptop_may = readFileOrNull ./secrets/ssh/laptop_may_pub;
   laptop_host = readFileOrNull ./secrets/ssh/laptop_host_pub;
+
+  server_may = readFileOrNull ./secrets/ssh/server_may_pub;
+  server_host = readFileOrNull ./secrets/ssh/server_host_pub;
   
   pub_keys = builtins.filter builtins.isString [ 
     desktop_may desktop_host 
     laptop_may laptop_host 
+    server_may server_host
   ];
   
   _ = if builtins.length pub_keys == 0 then abort "pub_keys must have at least one key" else null;

@@ -12,7 +12,7 @@ in
   networking.nat = {
     enable = true;
     enableIPv6 = false;
-    externalInterface = "eno1";
+    externalInterface = "enp6s0";
     internalInterfaces = [ "wg0" ];
   };
 
